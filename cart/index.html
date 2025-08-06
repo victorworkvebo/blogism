@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shopping Cart - Blogsism | Review your items and proceed to checkout">
+    <title>Shopping Cart - Blogsism | Great Blogs Here</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+    <!-- Header -->
+    <header class="site-header">
+        <!-- Top Header -->
+        <div class="top-header">
+            <div class="container">
+            <div class="header-content">
+                <!-- Site Branding -->
+                <div class="site-branding">
+                <a href="/" class="logo-link">
+                    <img src="/images/logo.png" 
+                     alt="Blogsism Logo" class="site-logo">
+                </a>
+                <div class="site-info">
+                    <h1 class="site-title">
+                    </h1>
+                </div>
+                </div>
+
+                    <!-- Header Right -->
+                    <div class="header-right">
+                        <!-- Search Box -->
+                        <div class="search-box">
+                            <form class="search-form" method="get">
+                                <label for="search-field" class="sr-only">Search for:</label>
+                                <input type="search" id="search-field" class="search-field" 
+                                       placeholder="Search products..." name="s">
+                                <button type="submit" class="search-button">
+                                    <span class="sr-only">Search</span>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="11" cy="11" r="8"></circle>
+                                        <path d="m21 21-4.35-4.35"></path>
+                                    </svg>
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Cart -->
+                        <div class="cart-box">
+                            <a href="/cart/" class="cart-link">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M3 3h2l.4 2M7 13h10l4-8H5.4m1.6 8L6 5H3m4 8v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-6m-10 0h10"></path>
+                                </svg>
+                                <span class="cart-count">0</span>
+                            </a>
+                            <div class="cart-total">
+                                <span class="total-label">Total</span>
+                                <span class="total-amount">$0.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation -->
+        <nav class="main-navigation" role="navigation" aria-label="Main Menu">
+            <div class="container">
+                <div class="nav-content">
+                    <!-- Mobile Logo -->
+                    <div class="mobile-branding">
+                        <a href="/" class="mobile-logo">
+                            <img src="https://web.archive.org/web/20210307201142im_/https://blogsism.com/wp-content/uploads/2019/10/Screenshot_7.png" 
+                                 alt="Blogsism">
+                        </a>
+                    </div>
+
+                    <!-- Menu Toggle -->
+                    <button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="sr-only">Toggle Menu</span>
+                    </button>
+
+                    <!-- Navigation Menu -->
+                    <ul id="primary-menu" class="nav-menu">
+                        <li class="menu-item">
+                            <a href="/">Shop</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="/category/antenna/">Antenna</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="/category/electric-razor/">Electric Razor</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="/category/flash-light/">Flash light</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="/privacy-policy/">Privacy Policy</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="/terms-of-use/">Terms Of Use</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="/contact/">Contact Us</a>
+                        </li>
+                    </ul>
+
+                    <!-- Mobile Cart -->
+                    <div class="mobile-cart">
+                        <a href="/cart/" class="mobile-cart-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 3h2l.4 2M7 13h10l4-8H5.4m1.6 8L6 5H3m4 8v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-6m-10 0h10"></path>
+                            </svg>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+        <div class="container">
+            <!-- Page Header -->
+            <div class="page-header">
+                <nav class="breadcrumb">
+                    <a href="/">Home</a> / <span>Shopping Cart</span>
+                </nav>
+                <h1 class="page-title">Shopping Cart</h1>
+            </div>
+
+            <!-- Empty Cart State -->
+            <div class="cart-empty-state" style="display: none;">
+                <div class="empty-cart-card">
+                    <div class="empty-cart-icon">
+                        <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M3 3h2l.4 2M7 13h10l4-8H5.4m1.6 8L6 5H3m4 8v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-6m-10 0h10"></path>
+                        </svg>
+                    </div>
+                    <h2>Your cart is empty</h2>
+                    <p>Looks like you haven't added any items to your cart yet. Start shopping to fill it up!</p>
+                    <a href="/" class="btn btn-primary btn-large">Continue Shopping</a>
+                </div>
+            </div>
+
+            <!-- Cart Items Section -->
+            <div class="cart-items-section">
+                <div class="cart-layout">
+                    <!-- Cart Items -->
+                    <div class="cart-items-container">
+                        <div class="cart-items-header">
+                            <h2>Your Items</h2>
+                            <button class="btn btn-outline btn-small clear-cart-btn">Clear Cart</button>
+                        </div>
+                        <div class="cart-items-list">
+                            <!-- Cart items will be populated by JavaScript -->
+                        </div>
+                        <div class="cart-actions">
+                            <a href="/" class="btn btn-outline">Continue Shopping</a>
+                        </div>
+                    </div>
+
+                    <!-- Cart Summary -->
+                    <div class="cart-summary-container">
+                        <div class="cart-summary-card">
+                            <h3>Order Summary</h3>
+                            <div class="summary-row">
+                                <span>Subtotal</span>
+                                <span>$0.00</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Shipping</span>
+                                <span>$5.99</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Tax</span>
+                                <span>$0.00</span>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-row total-row">
+                                <span>Total</span>
+                                <span>$0.00</span>
+                            </div>
+                            <button class="btn btn-primary btn-large btn-checkout">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 12l2 2 4-4"></path>
+                                    <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"></path>
+                                    <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"></path>
+                                    <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3"></path>
+                                    <path d="M12 21c0-1 1-3 3-3s3 2 3 3-1 3-3 3-3-2-3-3"></path>
+                                </svg>
+                                Proceed to Checkout
+                            </button>
+                            <div class="security-badges">
+                                <div class="security-badge">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                    </svg>
+                                    SSL Secure Checkout
+                                </div>
+                                <div class="security-badge">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M9 12l2 2 4-4"></path>
+                                        <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"></path>
+                                        <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"></path>
+                                        <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3"></path>
+                                        <path d="M12 21c0-1 1-3 3-3s3 2 3 3-1 3-3 3-3-2-3-3"></path>
+                                    </svg>
+                                    Money Back Guarantee
+                                </div>
+                                <div class="security-badge">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="1" y="3" width="15" height="13"></rect>
+                                        <polygon points="16,8 20,8 23,11 23,16 16,16 16,8"></polygon>
+                                        <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                        <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                                    </svg>
+                                    Free Shipping Over $50
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal">
+        <div class="checkout-modal-content">
+            <div class="checkout-modal-header">
+                <h2>Checkout</h2>
+                <button class="checkout-modal-close">&times;</button>
+            </div>
+            <div class="checkout-modal-body">
+                <!-- Step 1: Customer Information -->
+                <div class="checkout-step active" data-step="1">
+                    <div class="step-header">
+                        <div class="step-number">1</div>
+                        <h3>Customer Information</h3>
+                    </div>
+                    <form class="checkout-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first-name">First Name *</label>
+                                <input type="text" id="first-name" name="first-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="last-name">Last Name *</label>
+                                <input type="text" id="last-name" name="last-name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Step 2: Shipping Address -->
+                <div class="checkout-step" data-step="2">
+                    <div class="step-header">
+                        <div class="step-number">2</div>
+                        <h3>Shipping Address</h3>
+                    </div>
+                    <form class="checkout-form">
+                        <div class="form-group">
+                            <label for="address">Street Address *</label>
+                            <input type="text" id="address" name="address" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="state">State/Province *</label>
+                                <input type="text" id="state" name="state" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="zip">ZIP/Postal Code *</label>
+                                <input type="text" id="zip" name="zip" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country *</label>
+                                <select id="country" name="country" required>
+                                    <option value="">Select Country</option>
+                                    <option value="US">United States</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="AU">Australia</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="FR">France</option>
+                                    <option value="IT">Italy</option>
+                                    <option value="ES">Spain</option>
+                                    <option value="NL">Netherlands</option>
+                                    <option value="SE">Sweden</option>
+                                </select>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Step 3: Payment Method -->
+                <div class="checkout-step" data-step="3">
+                    <div class="step-header">
+                        <div class="step-number">3</div>
+                        <h3>Payment Method</h3>
+                    </div>
+                    <div class="payment-methods">
+                        <div class="payment-method">
+                            <input type="radio" id="paypal" name="payment-method" value="paypal" checked>
+                            <label for="paypal" class="payment-method-label">
+                                <div class="payment-method-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="1" y="5" width="22" height="14" rx="7"></rect>
+                                        <path d="M8 11h8"></path>
+                                        <path d="M8 15h6"></path>
+                                    </svg>
+                                </div>
+                                <div class="payment-method-info">
+                                    <h4>PayPal</h4>
+                                    <p>Pay securely with your PayPal account</p>
+                                </div>
+                                <div class="payment-method-check">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20,6 9,17 4,12"></polyline>
+                                    </svg>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="payment-method">
+                            <input type="radio" id="bank-transfer" name="payment-method" value="bank-transfer">
+                            <label for="bank-transfer" class="payment-method-label">
+                                <div class="payment-method-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 21h18"></path>
+                                        <path d="M5 21V7l8-4v18"></path>
+                                        <path d="M19 21V11l-6-4"></path>
+                                    </svg>
+                                </div>
+                                <div class="payment-method-info">
+                                    <h4>Bank Transfer</h4>
+                                    <p>Direct bank transfer with order details</p>
+                                </div>
+                                <div class="payment-method-check">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20,6 9,17 4,12"></polyline>
+                                    </svg>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="payment-details">
+                        <!-- Payment method details will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="checkout-order-summary">
+                    <!-- Order summary will be populated by JavaScript -->
+                </div>
+            </div>
+            <div class="checkout-modal-footer">
+                <button class="btn btn-outline btn-back" style="display: none;">Back</button>
+                <button class="btn btn-primary btn-next">Continue</button>
+                <button class="btn btn-primary btn-place-order" style="display: none;">Place Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="/">Home</a></li>
+                            <li><a href="/about/">About Us</a></li>
+                            <li><a href="/contact/">Contact</a></li>
+                            <li><a href="/faq/">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Categories</h4>
+                        <ul>
+                            <li><a href="/category/antenna/">Antennas</a></li>
+                            <li><a href="/category/electric-razor/">Electric Razors</a></li>
+                            <li><a href="/category/flash-light/">Flashlights</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Customer Service</h4>
+                        <ul>
+                            <li><a href="/support/">Support Center</a></li>
+                            <li><a href="/shipping-policy/">Shipping Policy</a></li>
+                            <li><a href="/refund-policy/">Return Policy</a></li>
+                            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Connect With Us</h4>
+                        <ul>
+                            <li><a href="/careers/">Careers</a></li>
+                            <li><a href="/press/">Press</a></li>
+                            <li><a href="mailto:info@blogsism.com">Email Us</a></li>
+                            <li><a href="tel:+1234567890">Call Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <a href="/">Blogsism</a> | 
+                    Designed by: <a href="https://themefreesia.com/" target="_blank">Theme Freesia</a> | 
+                    © 2021 <a href="https://wordpress.org/" target="_blank">WordPress</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <button class="back-to-top" type="button" aria-label="Go to top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m18 15-6-6-6 6"></path>
+            </svg>
+        </button>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>
